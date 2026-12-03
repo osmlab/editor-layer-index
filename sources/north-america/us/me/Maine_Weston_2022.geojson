@@ -3,15 +3,15 @@
     "properties": {
         "id": "Maine_Weston_2022",
         "attribution": {
-            "url": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+            "url": "https://mainegeolibrary-maine.hub.arcgis.com/",
             "text": "Maine Orthoimagery Program",
             "required": false
         },
         "name": "Maine Orthoimagery Program: Weston (2022)",
         "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-        "url": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWeston2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWeston2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}",
+        "url": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWeston2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWeston2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}",
         "max_zoom": 21,
-        "license_url": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalWeston2022/ImageServer/info/iteminfo",
+        "license_url": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWeston2022/ImageServer/info/iteminfo",
         "country_code": "US",
         "type": "wms",
         "available_projections": [
