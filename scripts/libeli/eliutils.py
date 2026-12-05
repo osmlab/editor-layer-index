@@ -1,3 +1,4 @@
+import os
 import re
 import xml.etree.ElementTree as ET
 from dataclasses import dataclass
@@ -207,3 +208,23 @@ def orient_geometry_rfc7946(geometry: Polygon | MultiPolygon) -> Polygon | Multi
     elif isinstance(geometry, MultiPolygon): # type: ignore
         return MultiPolygon([orient(geom, sign=1.0) for geom in geometry.geoms]) # type: ignore
     raise ValueError(f"Only Polygon or MultiPolygon types are supported, not {type(geometry)}")
+
+
+ELI_PAGES_URL = "https://osmlab.github.io/editor-layer-index/"
+
+
+def local_path_for_eli_url(url: str, repo_root: str) -> Optional[str]:
+    """Return the path in the repository that is published at url on GitHub Pages.
+
+    Returns None if url is not served from the ELI GitHub Pages site.
+    """
+    if not url.startswith(ELI_PAGES_URL):
+        return None
+    relative_path = url[len(ELI_PAGES_URL) :].split("?", 1)[0].split("#", 1)[0]
+    if not relative_path:
+        return None
+    root = os.path.realpath(repo_root)
+    path = os.path.realpath(os.path.join(root, *relative_path.split("/")))
+    if os.path.commonpath([root, path]) != root:
+        return None
+    return path
