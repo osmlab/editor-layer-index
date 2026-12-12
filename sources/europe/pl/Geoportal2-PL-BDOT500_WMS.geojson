@@ -6,7 +6,7 @@
         "i18n": false,
         "description": "Baza Danych Obiektów Topograficznych",
         "type": "wms",
-        "url": "https://integracja.gugik.gov.pl/cgi-bin/KrajowaIntegracjaBazDanychObiektowTopograficznych?BBOX={bbox}&CRS={proj}&FORMAT=image/jpeg&HEIGHT={height}&LAYERS=bdot&REQUEST=GetMap&SERVICE=WMS&STYLES=&VERSION=1.3.0&WIDTH={width}",
+        "url": "https://integracja.gugik.gov.pl/cgi-bin/KrajowaIntegracjaBazDanychObiektowTopograficznych?language=pol&FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=bdot&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}",
         "country_code": "PL",
         "available_projections": [
             "EPSG:2176",
@@ -24,7 +24,7 @@
         },
         "icon": "https://wiki.openstreetmap.org/w/images/f/fd/Geoportal2.png",
         "terms-of-use-text": "https://www.geoportal.gov.pl/pl/o-geoportalu/regulamin/",
-        "max_zoom": 24,
+        "max_zoom": 22,
         "license_url": "https://wiki.openstreetmap.org/wiki/Geoportal.gov.pl",
         "custom-http-headers": {
             "header-name": "User-Agent",
@@ -32,7 +32,7 @@
         },
         "privacy_policy_url": "https://www.geoportal.gov.pl/pl/o-geoportalu/polityka-prywatnosci/",
         "category": "other",
-        "overlay": false,
+        "overlay": true,
         "transparent": true
     },
     "geometry": {
