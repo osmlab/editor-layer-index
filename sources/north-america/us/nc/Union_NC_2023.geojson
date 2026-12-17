@@ -1,25 +1,22 @@
 {
     "type": "Feature",
     "properties": {
-        "id": "Union_Ortho_2019",
+        "id": "Union_Ortho_2023",
         "attribution": {
             "url": "https://www.unioncountync.gov/government/departments-f-p/gis-mapping",
             "text": "Union County GIS",
             "required": false
         },
-        "name": "Union County Orthoimagery (2019)",
+        "name": "Union County Orthoimagery (2023)",
         "icon": "https://www.unioncountync.gov/Project/Contents/Main/_gfx/cmn/logo.svg",
-        "url": "https://gis-image1.unioncountync.gov/arcgis/rest/services/GoMapsOrthos/Orthos2019/MapServer/export?f=image&format=jpg&layers=show,0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}",
-        "max_zoom": 18,
+        "url": "https://ucwater.unioncountync.gov/image/rest/services/orthos/orthos_2023/MapServer/tile/{zoom}/{y}/{x}",
+        "max_zoom": 20,
         "license_url": "https://wiki.openstreetmap.org/wiki/North_Carolina/Union_County_GIS",
         "country_code": "US",
-        "type": "wms",
-        "available_projections": [
-            "EPSG:3857"
-        ],
-        "start_date": "2019",
-        "end_date": "2019",
-        "description": "The 2019 orthoimagery for Union County in the State of North Carolina",
+        "type": "tms",
+        "start_date": "2023",
+        "end_date": "2023",
+        "description": "The 2023 orthoimagery for Union County in the State of North Carolina",
         "category": "historicphoto",
         "valid-georeference": true,
         "privacy_policy_url": "https://www.unioncountync.gov/government/privacy-policy"
