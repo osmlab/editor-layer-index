@@ -12,13 +12,23 @@
         "type": "wms",
         "description": "Servei de mapa de l'ortofoto més recent de les Illes Balears",
         "available_projections": [
-            "EPSG:3857",
-            "EPSG:4230",
-            "EPSG:4258",
+            "CRS:84",
             "EPSG:4326",
-            "EPSG:23031",
             "EPSG:25831",
-            "EPSG:32631"
+            "EPSG:25828",
+            "EPSG:25829",
+            "EPSG:25830",
+            "EPSG:32628",
+            "EPSG:32629",
+            "EPSG:32630",
+            "EPSG:32631",
+            "EPSG:4258",
+            "EPSG:3857",
+            "EPSG:102100",
+            "EPSG:4230",
+            "EPSG:23029",
+            "EPSG:23030",
+            "EPSG:23031"
         ],
         "best": true,
         "license_url": "https://ideib.caib.es/cataleg/srv/cat/catalog.search#/metadata/B9DFC897-064E-4004-8DF4-1CB3C2CA8E78",
@@ -27,37 +37,12 @@
     },
     "geometry": {
         "type": "Polygon",
-        "coordinates": [
-            [
-                [
-                    1.208491,
-                    38.05675
-                ],
-                [
-                    3.284907,
-                    38.90386
-                ],
-                [
-                    4.938349,
-                    39.71987
-                ],
-                [
-                    4.284662,
-                    40.7098
-                ],
-                [
-                    1.845698,
-                    40.02341
-                ],
-                [
-                    0.615229,
-                    39.05332
-                ],
-                [
-                    1.208491,
-                    38.05675
-                ]
-            ]
-        ]
+        "coordinates": [[
+            [0.961612, 38.283951],
+            [4.449876, 38.283951],
+            [4.449876, 40.303625],
+            [0.961612, 40.303625],
+            [0.961612, 38.283951]
+        ]]
     }
 }
