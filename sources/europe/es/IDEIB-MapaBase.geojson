@@ -1,0 +1,58 @@
+{
+    "type": "Feature",
+    "properties": {
+        "id": "IDEIB",
+        "attribution": {
+            "text": "Infraestructura de Dades Espacials de les Illes Balears",
+            "required": true
+        },
+        "name": "IDEIB - Mapa topogràfic base Illes Balears",
+        "url": "https://ideib.caib.es/geoserveis/services/public/GOIB_MapaBase_IB/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=0&STYLES=&FORMAT=image/png&TRANSPARENT=true&WIDTH={width}&HEIGHT={height}&SRS={proj}&BBOX={bbox}",
+        "country_code": "ES",
+        "type": "wms",
+        "description": "El mapa base les Illes Balears és una cartografia a totes les escales dels territori Balear",
+        "available_projections": [
+            "CRS:84",
+            "EPSG:4326",
+            "EPSG:25831"
+        ],
+        "license_url": "https://ideib.caib.es/cataleg/srv/cat/catalog.search#/metadata/A62E26D1-4D81-4A5B-BE6C-799C4DD2F389",
+        "privacy_policy_url": "https://www.caib.es/sites/sitibsa/ca/aviso_legal-66839/",
+        "category": "map"
+    },
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    1.208491,
+                    38.05675
+                ],
+                [
+                    3.284907,
+                    38.90386
+                ],
+                [
+                    4.938349,
+                    39.71987
+                ],
+                [
+                    4.284662,
+                    40.7098
+                ],
+                [
+                    1.845698,
+                    40.02341
+                ],
+                [
+                    0.615229,
+                    39.05332
+                ],
+                [
+                    1.208491,
+                    38.05675
+                ]
+            ]
+        ]
+    }
+}
