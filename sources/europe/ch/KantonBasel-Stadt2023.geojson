@@ -7,7 +7,7 @@
         "url": "https://wms.geo.bs.ch/?LAYERS=OF_TrueOrthofoto2023Mai&STYLES=&FORMAT=image/jpeg&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap",
         "start_date": "2023-05",
         "end_date": "2023-05",
-        "best": true,
+        "best": false,
         "country_code": "CH",
         "attribution": {
             "text": "Geodaten Kanton Basel-Stadt",
@@ -22,8 +22,8 @@
         ],
         "max_zoom": 21,
         "min_zoom": 7,
-        "privacy_policy_url": "https://www.geo.bs.ch/system/disclaimer.html",
-        "license_url": "https://www.geo.bs.ch/nutzung/nutzungsbedingungen.html",
+        "privacy_policy_url": "https://www.bs.ch/bvd/grundbuch-und-vermessungsamt/geo/anwendungen/datenschutzerklaerung-geoportal",
+        "license_url": "https://www.bs.ch/bvd/grundbuch-und-vermessungsamt/geo/anwendungen/agb",
         "category": "photo"
     },
     "geometry": {
