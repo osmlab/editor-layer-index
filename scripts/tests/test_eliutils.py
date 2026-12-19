@@ -2,7 +2,12 @@ import os
 from typing import Any, Dict, List, Optional
 
 import pytest
-from libeli.eliutils import BoundingBox, clean_projections, search_encoding
+from libeli.eliutils import (
+    BoundingBox,
+    clean_projections,
+    local_path_for_eli_url,
+    search_encoding,
+)
 
 
 @pytest.mark.parametrize(
@@ -49,3 +54,27 @@ def test_search_encoding():
     with open(data_path, "r") as f:
         xml = f.read()
     assert search_encoding(xml) == "UTF-8"
+
+
+@pytest.mark.parametrize(
+    "url,expected",
+    [
+        (
+            "https://osmlab.github.io/editor-layer-index/sources/north-america/us/pa/PEMA.svg",
+            os.path.join("sources", "north-america", "us", "pa", "PEMA.svg"),
+        ),
+        (
+            "https://osmlab.github.io/editor-layer-index/sources/a/icon.png?v=2",
+            os.path.join("sources", "a", "icon.png"),
+        ),
+        ("https://example.com/editor-layer-index/sources/a/icon.png", None),
+        ("https://osmlab.github.io/editor-layer-index/", None),
+        ("https://osmlab.github.io/editor-layer-index/../../etc/passwd", None),
+    ],
+)
+def test_local_path_for_eli_url(tmp_path, url: str, expected: Optional[str]) -> None:
+    path = local_path_for_eli_url(url, str(tmp_path))
+    if expected is None:
+        assert path is None
+    else:
+        assert path == os.path.join(os.path.realpath(tmp_path), expected)
