@@ -13,7 +13,10 @@
         "max_zoom": 20,
         "license_url": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
         "country_code": "US",
-        "type": "tms",
+        "type": "wms",
+        "available_projections": [
+            "EPSG:3857"
+        ],
         "start_date": "2023-01",
         "end_date": "2023-02",
         "description": "The 2023 orthoimagery for Citrus County in the State of Florida",
