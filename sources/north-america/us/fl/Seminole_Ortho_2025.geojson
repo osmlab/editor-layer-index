@@ -8,7 +8,7 @@
             "required": false
         },
         "name": "Seminole County Orthoimagery (2025)",
-        "url": "https://utility.arcgis.com/usrsvcs/servers/1cbe77ee7a0c40319d585f1eb5db357d/rest/services/Aerials2025/MapServer/tile/{zoom}/{y}/{x}",
+        "url": "https://utility.arcgis.com/usrsvcs/servers/1cbe77ee7a0c40319d585f1eb5db357d/rest/services/Aerials2025/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}",
         "max_zoom": 20,
         "license_url": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
         "country_code": "US",
@@ -16,7 +16,7 @@
         "start_date": "2025",
         "end_date": "2025",
         "description": "The 2025 orthoimagery for Seminole County of the State of Florida",
-        "category": "photo",
+        "category": "historicphoto",
         "valid-georeference": true,
         "privacy_policy_url": "https://www.scpafl.org/Privacy"
     },

@@ -1,21 +1,21 @@
 {
     "type": "Feature",
     "properties": {
-        "id": "Manatee_Ortho_2022",
+        "id": "Manatee_Ortho_2025_CIR",
         "attribution": {
             "url": "https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems",
             "text": "Manatee County GIS",
             "required": false
         },
-        "name": "Manatee County Orthoimagery (2022)",
-        "url": "https://www.mymanatee.org/gisimg/rest/services/POST_IAN_IMAGERY/POST_IAN_IMAGERY_2022/ImageServer/tile/{zoom}/{y}/{x}",
+        "name": "Manatee County Orthoimagery Infrared (2025)",
+        "url": "https://www.mymanatee.org/gisimg/rest/services/2025/AERIAL_2025_CIR/ImageServer/tile/{zoom}/{y}/{x}",
         "max_zoom": 19,
         "license_url": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
         "country_code": "US",
         "type": "tms",
-        "start_date": "2022",
-        "end_date": "2022",
-        "description": "The 2022 (Post-Ian) orthoimagery for Manatee County of the State of Florida",
+        "start_date": "2024-12-23",
+        "end_date": "2025-01-25",
+        "description": "The 2025 color infrared orthoimagery for Manatee County of the State of Florida",
         "category": "historicphoto",
         "valid-georeference": true,
         "privacy_policy_url": "https://www.mymanatee.org/government/policies___disclaimers"
