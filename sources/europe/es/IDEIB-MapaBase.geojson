@@ -13,6 +13,7 @@
         "description": "El mapa base les Illes Balears és una cartografia a totes les escales dels territori Balear",
         "available_projections": [
             "CRS:84",
+            "EPSG:3857",
             "EPSG:4326",
             "EPSG:25831"
         ],
@@ -22,12 +23,29 @@
     },
     "geometry": {
         "type": "Polygon",
-        "coordinates": [[
-            [0.961612, 38.283951],
-            [4.449876, 38.283951],
-            [4.449876, 40.303625],
-            [0.961612, 40.303625],
-            [0.961612, 38.283951]
-        ]]
+        "coordinates": [
+            [
+                [
+                    0.961612,
+                    38.283951
+                ],
+                [
+                    4.449876,
+                    38.283951
+                ],
+                [
+                    4.449876,
+                    40.303625
+                ],
+                [
+                    0.961612,
+                    40.303625
+                ],
+                [
+                    0.961612,
+                    38.283951
+                ]
+            ]
+        ]
     }
 }
