@@ -62,6 +62,9 @@ parser = ArgumentParser(description="Strict checks for ELI sources newly added")
 parser.add_argument("path", nargs="+", help="Path of files to check.")
 
 arguments = parser.parse_args()
+
+repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 logger = colorlog.getLogger()
 logger.setLevel("INFO")
 handler = colorlog.StreamHandler()
@@ -957,23 +960,34 @@ for filename in arguments.path:
         # Check icon url exists
         if "icon" in source["properties"] and source["properties"]["icon"].startswith("http"):
             url = source["properties"]["icon"]
-            try:
-                r = requests.get(url, headers=headers, verify=False, timeout=(5, 20))
-                if not r.status_code == 200:
+            # Icons hosted by ELI may be added in the same change, before they are deployed
+            local_icon = eliutils.local_path_for_eli_url(url, repo_root)
+            if local_icon is not None:
+                if not os.path.isfile(local_icon):
                     messages.append(
                         Message(
                             level=MessageLevel.ERROR,
-                            message=f"{filename}: icon url {url} is not reachable: HTTP code: {r.status_code}",
+                            message=f"{filename}: icon url {url} points to {os.path.relpath(local_icon, repo_root)}, which does not exist in the repository",
                         )
                     )
+            else:
+                try:
+                    r = requests.get(url, headers=headers, verify=False, timeout=(5, 20))
+                    if not r.status_code == 200:
+                        messages.append(
+                            Message(
+                                level=MessageLevel.ERROR,
+                                message=f"{filename}: icon url {url} is not reachable: HTTP code: {r.status_code}",
+                            )
+                        )
 
-            except Exception as e:
-                messages.append(
-                    Message(
-                        level=MessageLevel.ERROR,
-                        message=f"{filename}: icon url {url} is not reachable: {e}",
+                except Exception as e:
+                    messages.append(
+                        Message(
+                            level=MessageLevel.ERROR,
+                            message=f"{filename}: icon url {url} is not reachable: {e}",
+                        )
                     )
-                )
 
         # Privacy policy
         # Check if privacy url is set
